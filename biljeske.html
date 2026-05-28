@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilješke</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Planer putovanja</div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="putovanja.html">Putovanja</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="troskovi.html">Troškovi</a>
+            <a href="plan.html">Plan</a>
+            <a href="biljeske.html">Bilješke</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="postavke.html">Postavke</a>
+        </nav>
+    </header>
+
+    <main class="glavni">
+        <section class="page-intro">
+            <h1>Bilješke</h1>
+            <p class="lead">Zapiši podsjetnike, ideje, popise stvari i važne napomene prije puta.</p>
+        </section>
+
+        <div class="kartica form-panel">
+            <label>Nova bilješka</label>
+            <textarea id="biljeska-unos" rows="4" placeholder="Upiši bilješku..."></textarea>
+            <button id="gumb-dodaj-biljesku">Dodaj bilješku</button>
+        </div>
+
+        <ul id="lista-biljeski" class="grid" style="list-style:none;padding:0;"></ul>
+    </main>
+
+    <div class="slike-sekcija">
+    <img src="img/slika1.jpg" alt="Slika 1">
+    <img src="img/slika2.png" alt="Slika 2">
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

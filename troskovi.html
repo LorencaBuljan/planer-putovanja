@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troškovi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Planer putovanja</div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="putovanja.html">Putovanja</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="troskovi.html">Troškovi</a>
+            <a href="plan.html">Plan</a>
+            <a href="biljeske.html">Bilješke</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="postavke.html">Postavke</a>
+        </nav>
+    </header>
+
+    <main class="glavni">
+
+        <section class="page-intro">
+            <h1>Troškovi</h1>
+            <p class="lead">
+                Prati potrošnju po kategorijama i brzo izračunaj ukupan budžet.
+            </p>
+        </section>
+
+        <div class="kartica form-panel">
+            <label>Naziv troška</label>
+            <input id="trosak-naziv" type="text" placeholder="npr. Ulaznica">
+
+            <label>Iznos (€)</label>
+            <input id="trosak-iznos" type="number" placeholder="npr. 12">
+
+            <label>Kategorija</label>
+            <select id="trosak-kategorija">
+                <option>Prijevoz</option>
+                <option>Hrana</option>
+                <option>Smještaj</option>
+                <option>Kultura</option>
+                <option>Ostalo</option>
+            </select>
+
+            <button id="gumb-dodaj-trosak">Dodaj trošak</button>
+        </div>
+
+        <h2>
+            <span class="total-box">
+                Ukupno: <span id="troskovi-ukupno">0</span> €
+            </span>
+        </h2>
+
+        <div id="lista-troskova" class="grid"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

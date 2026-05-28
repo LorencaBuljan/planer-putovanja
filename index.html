@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Početna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Planer putovanja</div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="putovanja.html">Putovanja</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="troskovi.html">Troškovi</a>
+            <a href="plan.html">Plan</a>
+            <a href="biljeske.html">Bilješke</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="postavke.html">Postavke</a>
+        </nav>
+    </header>
+
+    <main class="glavni">
+
+        <section class="hero-banner">
+            <div class="hero-content">
+                <p>Osobni planer putovanja</p>
+                <h1>Dobrodošao/la!</h1>
+                <p>Planiraj destinacije, troškove, aktivnosti i bilješke na jednom mjestu.</p>
+
+                <div class="hero-actions">
+                    <a class="btn" href="putovanja.html">Dodaj putovanje</a>
+                    <a class="btn secondary" href="plan.html">Pogledaj plan</a>
+                </div>
+            </div>
+        </section>
+
+        <h2>Pregled</h2>
+        <div class="grid">
+            <div class="kartica">
+                <span class="stat-label">Ukupno putovanja</span>
+                <p class="broj"><span id="broj-putovanja">0</span></p>
+            </div>
+
+            <div class="kartica">
+                <span class="stat-label">Ukupni troškovi</span>
+                <p class="broj"><span id="broj-troskova">0 €</span></p>
+            </div>
+
+            <div class="kartica">
+                <span class="stat-label">Današnje aktivnosti</span>
+                <p class="broj"><span id="broj-aktivnosti">0</span></p>
+            </div>
+        </div>
+
+        <h2>Brzi prečaci</h2>
+        <div class="grid">
+            <a href="putovanja.html" class="kartica quick-card">Novo putovanje</a>
+            <a href="destinacije.html" class="kartica quick-card">Nova destinacija</a>
+            <a href="troskovi.html" class="kartica quick-card">Dodaj trošak</a>
+            <a href="biljeske.html" class="kartica quick-card">Nova bilješka</a>
+        </div>
+
+        <h2>Sljedeće putovanje</h2>
+        <div class="grid">
+            <div class="kartica">
+                <p><strong>Naziv:</strong> <span id="prikaz-naziv">—</span></p>
+                <p><strong>Datum:</strong> <span id="prikaz-datum">—</span></p>
+                <p><strong>Lokacija:</strong> <span id="prikaz-lokacija">—</span></p>
+                <p><strong>Država:</strong> <span id="prikaz-drzava">—</span></p>
+            </div>
+
+            <iframe id="pocetna-karta"
+                width="100%"
+                height="260"
+                loading="lazy"
+                allowfullscreen
+                src="https://www.google.com/maps?q=Europe&output=embed">
+            </iframe>
+        </div>
+
+        <h2>Zadnje bilješke</h2>
+        <ul id="lista-biljeski" class="grid" style="list-style:none;padding:0;"></ul>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

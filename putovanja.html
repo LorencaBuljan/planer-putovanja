@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Putovanja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="putovanja">
+    <header>
+        <div class="logo">Planer putovanja</div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="putovanja.html">Putovanja</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="troskovi.html">Troškovi</a>
+            <a href="plan.html">Plan</a>
+            <a href="biljeske.html">Bilješke</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="postavke.html">Postavke</a>
+        </nav>
+    </header>
+
+    <main class="glavni">
+
+        <section class="page-intro">
+            <h1>Putovanja</h1>
+            <p class="lead">
+                Dodaj novo putovanje, uredi detalje, odaberi aktivno putovanje i spremi fotografije u galeriju.
+            </p>
+        </section>
+
+
+
+
+        <div class="kartica form-panel">
+            <label>Brzo dodavanje</label>
+            <input id="unos-putovanja" type="text" placeholder="npr. Proljeće u Barceloni">
+            <button id="gumb-dodaj-putovanje">Dodaj</button>
+        </div>
+
+        <div id="lista-putovanja" class="grid"></div>
+
+        <h2>Detalji putovanja</h2>
+        <div class="kartica">
+            <p><strong>Naziv:</strong> <span id="prikaz-naziv">—</span></p>
+            <p><strong>Datum:</strong> <span id="prikaz-datum">—</span></p>
+            <p><strong>Lokacija:</strong> <span id="prikaz-lokacija">—</span></p>
+            <p><strong>Država:</strong> <span id="prikaz-drzava">—</span></p>
+            <p><strong>Opis:</strong> <span id="prikaz-opis">—</span></p>
+        </div>
+
+        <h2>Uredi odabrano putovanje</h2>
+        <div class="kartica">
+            <label>Naziv</label>
+            <input id="put-naziv" type="text">
+
+            <label>Datum</label>
+            <input id="put-datum" type="date">
+
+            <label>Lokacija</label>
+            <input id="put-lokacija" type="text">
+
+            <label>Država</label>
+            <input id="put-drzava" type="text">
+
+            <label>Opis</label>
+            <textarea id="put-opis" rows="3"></textarea>
+
+            <button id="gumb-spremi-putovanje">Spremi promjene</button>
+        </div>
+
+        <h2>Galerija putovanja</h2>
+        <div class="kartica form-panel">
+            <input type="file" id="put-upload-slika" accept="image/*">
+        </div>
+
+        <div id="put-galerija" class="grid"></div>
+
+        <h2>Karta</h2>
+        <iframe
+            id="pocetna-karta"
+            width="100%"
+            height="300"
+            loading="lazy"
+            allowfullscreen
+            src="https://www.google.com/maps?q=Europe&output=embed">
+        </iframe>
+
+    </main>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

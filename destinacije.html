@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinacije</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Planer putovanja</div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="putovanja.html">Putovanja</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="troskovi.html">Troškovi</a>
+            <a href="plan.html">Plan</a>
+            <a href="biljeske.html">Bilješke</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="postavke.html">Postavke</a>
+        </nav>
+    </header>
+
+    <main class="glavni">
+        <section class="page-intro">
+            <h1>Destinacije</h1>
+            <p class="lead">Spremi mjesta koja želiš posjetiti i kratke opise za planiranje puta.</p>
+        </section>
+
+        <div class="kartica form-panel">
+            <label>Naziv destinacije</label>
+            <input id="dest-naziv" type="text" placeholder="Naziv destinacije">
+
+            <label>Država</label>
+            <input id="dest-drzava" type="text" placeholder="Država">
+
+            <label>Opis</label>
+            <textarea id="dest-opis" rows="3" placeholder="Opis destinacije"></textarea>
+
+            <button id="gumb-dodaj-destinaciju">Dodaj destinaciju</button>
+        </div>
+
+        <div id="lista-destinacija" class="grid"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan aktivnosti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="plan">
+    <header>
+        <div class="logo">Planer putovanja</div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="putovanja.html">Putovanja</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="troskovi.html">Troškovi</a>
+            <a href="plan.html">Plan</a>
+            <a href="biljeske.html">Bilješke</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="postavke.html">Postavke</a>
+        </nav>
+    </header>
+
+    <main class="glavni">
+
+        <section class="page-intro">
+            <h1>Plan aktivnosti</h1>
+            <p class="lead">Napravi raspored po danima, vremenu, kategoriji i prioritetu.</p>
+        </section>
+
+        <div class="kartica form-panel">
+            <label>Naziv aktivnosti</label>
+            <input id="plan-naziv" type="text" placeholder="npr. Obilazak centra">
+
+            <label>Dan</label>
+            <select id="plan-dan">
+                <option>Ponedjeljak</option>
+                <option>Utorak</option>
+                <option>Srijeda</option>
+                <option>Četvrtak</option>
+                <option>Petak</option>
+                <option>Subota</option>
+                <option>Nedjelja</option>
+            </select>
+
+            <label>Početak</label>
+            <input id="plan-pocetak" type="time">
+
+            <label>Trajanje (min)</label>
+            <input id="plan-trajanje" type="number" placeholder="npr. 120">
+
+            <label>Kategorija</label>
+            <select id="plan-kategorija">
+                <option>Šetnja</option>
+                <option>Kultura</option>
+                <option>Hrana</option>
+                <option>Slobodno vrijeme</option>
+                <option>Ostalo</option>
+            </select>
+
+            <label>Prioritet</label>
+            <select id="plan-prioritet">
+                <option>Nisko</option>
+                <option>Srednje</option>
+                <option>Visok</option>
+            </select>
+
+            <label>Opis</label>
+            <textarea id="plan-opis" rows="3" placeholder="Kratki opis aktivnosti"></textarea>
+
+            <button id="plan-gumb-dodaj">Dodaj aktivnost</button>
+        </div>
+
+        <h2>Popis aktivnosti</h2>
+        <div id="plan-lista" class="grid"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

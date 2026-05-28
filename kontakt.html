@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Planer putovanja</div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="putovanja.html">Putovanja</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="troskovi.html">Troškovi</a>
+            <a href="plan.html">Plan</a>
+            <a href="biljeske.html">Bilješke</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="postavke.html">Postavke</a>
+        </nav>
+    </header>
+
+    <main class="glavni">
+
+        <section class="page-intro">
+            <h1>Kontakt</h1>
+            <p class="lead">
+                Podaci autora projekta, kontakt obrazac i lokacija škole.
+            </p>
+        </section>
+
+        <div class="kontakt-grid">
+
+            <div class="kontakt-kartica">
+                <div class="kontakt-kartica">
+                <div class="kontakt-avatar" style="display:inline-grid; place-items:center; background:#e8dbc8; font-size:2rem;">
+                    <img src="img/avatar1.jpeg" alt="Lorenca Buljan">
+                </div>
+                </div>
+                <h3>Lorenca Buljan</h3>
+                <p>2. razred PMG</p>
+                <p>Gimnazija dr. Mate Ujevića Imotski</p>
+                <p><a href="mailto:lorenca.buljan1@skole.hr">lorenca.buljan1@skole.hr</a></p>
+            </div>
+
+            <div class="kontakt-kartica">
+                <div class="kontakt-kartica">
+                <div class="kontakt-avatar" style="display:inline-grid; place-items:center; background:#e8dbc8; font-size:2rem;">
+                    <img src="img/avatar2.jpeg" alt="Ana Marija Lončar">
+                </div>
+                </div>
+                <h3>Ana Marija Lončar</h3>
+                <p>2. razred PMG</p>
+                <p>Gimnazija dr. Mate Ujevića Imotski</p>
+                <p><a href="mailto:ana.loncar13@skole.hr">ana.loncar13@skole.hr</a></p>
+            </div>
+
+        </div>
+
+        <div class="grid">
+
+            <div class="forma">
+                <h2>Kontakt obrazac</h2>
+
+                <label for="ime">Ime i prezime</label>
+                <input id="ime" type="text" placeholder="Upiši ime i prezime">
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="Upiši email">
+
+                <label for="poruka">Poruka</label>
+                <textarea id="poruka" rows="4" placeholder="Upiši poruku"></textarea>
+
+                <button type="button">Pošalji</button>
+            </div>
+
+            <div>
+                <h2>Naša škola</h2>
+                <iframe
+                    src="https://www.google.com/maps?q=Gimnazija%20dr.%20Mate%20Ujevi%C4%87a%20Imotski&output=embed"
+                    width="100%"
+                    height="330"
+                    loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
